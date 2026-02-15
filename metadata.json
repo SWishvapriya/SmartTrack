@@ -1,0 +1,7 @@
+{
+  "name": "SmartTrack - Intelligent Transport Solution",
+  "description": "A comprehensive bus tracking and e-ticketing platform featuring real-time tracking, seat reservation, and digital ticketing.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
